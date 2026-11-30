@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ohnahmate: stuff</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    pre {
+      background: #f4f4f4;
+      padding: 12px;
+      overflow-x: auto;
+    }
+    code {
+      background: #eee;
+      padding: 2px 5px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="content"></div>
+
+  <script type="text/markdown" id="my-markdown">
+
+## Dokr
+      
+[Download Dokr](https://github.com/ohnahmate/Dokr/releases)
+
+## Fake OS
+                
+[Fake OS HTML Locally hosted](https://github.com/ohnahmate/Fake-OS-HTML)
+               
+[Fake OS](https://ohnahmate.github.io/Fake-OS/)
+          
+[Fake OS Beta](https://ohnahmate.github.io/Fake-OS-Beta/)
+  </script>
+
+  <script>
+    const markdown = document.getElementById("my-markdown").textContent.trim();
+    document.getElementById("content").innerHTML = marked.parse(markdown);
+  </script>
+</body>
+</html>
